@@ -109,7 +109,7 @@ The reading guide embedded at the top of every report tells the model to distrus
 No packages to install. Requirements: **Python 3.9+** (standard library only, no network access).
 
 ```bash
-git clone https://github.com/<you>/zip2ai.git
+git clone https://github.com/Sepehryi1/zip2ai.git
 cd zip2ai
 python zip2ai.py --help
 ```
@@ -203,6 +203,3 @@ Applied in order: (1) known binary extension; (2) UTF-32-LE BOM; (3) UTF-16 BOM 
 
 ---
 
-## License
-
-Choose a license for your repository (for example MIT) and add a `LICENSE` file.
